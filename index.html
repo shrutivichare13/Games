@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spelling Bee</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="main-layout">
+    <div class="game-panel">
+
+      <!-- Top Progress Section -->
+      <div class="top-progress">
+
+        <div class="top-header">
+          <div class="level-info">
+            <div id="topLevelText" class="level-name">Beginner</div>
+            <div id="nextLevelHint" class="next-level-hint"><strong>15</strong> to Novice</div>
+          </div>
+          <div class="progress-bar" id="topProgressBar"></div>
+
+        </div>
+
+        <div class="dropdown-container">
+          <div class="dropdown-bar" onclick="toggleDropdown()">
+            <span id="dropdown-placeholder">Your words ...</span>
+            <span class="arrow">&#x25BC;</span>
+          </div>
+          <ul class="dropdown-list" id="dropdownList"></ul>
+        </div>
+
+      </div>
+      <!-- /Top Progress -->
+
+      <!-- Current Word Display -->
+      <div id="wordDisplay" class="word-display"></div>
+
+      <!-- Honeycomb Grid -->
+      <div class="honeycomb" id="honeycomb"></div>
+
+      <!-- Controls -->
+      <div class="controls">
+        <button onclick="deleteLastLetter()">Delete</button>
+        <button onclick="shuffleLetters()">⟳</button>
+        <button class="submit" onclick="submitWord()">Enter</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Message (errors, points) -->
+  <div id="message" class="message"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
